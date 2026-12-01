@@ -10,6 +10,23 @@ A full penetration-testing walkthrough of the **Bluemoon: 2021** boot2root machi
 
 ---
 
+## Introduction
+
+This repository documents a complete penetration-testing walkthrough of **Bluemoon: 2021**, a boot2root vulnerable virtual machine hosted on Vulnhub. The objective of the lab is to gain initial foothold, escalate privileges across local user accounts, and ultimately obtain root access by capturing three flags (`user1.txt`, `user2.txt`, and `root.txt`).
+
+Throughout this exercise, the attack chain progresses through several realistic security weaknesses:
+
+- **Reconnaissance & Service Enumeration:** Identifying the target host on the lab network and enumerating active services (`FTP`, `SSH`, and `HTTP`).
+- **Web Enumeration & Hidden Credential Discovery:** Uncovering a hidden directory, following a maintenance redirect to a QR code image, and decoding it to extract FTP credentials.
+- **FTP File Retrieval:** Accessing the FTP service to retrieve a hint file and a custom password list targeting a local user (`robin`).
+- **SSH Brute-Forcing & Initial Access:** Using `hydra` with the targeted wordlist to authenticate via SSH as `robin` and capture the first user flag.
+- **Machine:** Bluemoon: 2021
+- **Platform:** Vulnhub
+- **Attacker OS:** Kali Linux
+- **Goal:** Capture `user1.txt`, `user2.txt`, and `root.txt`
+
+---
+
 ## Table of Contents
 
 1. [Phase 1: Reconnaissance and Port Scanning](#phase-1-reconnaissance-and-port-scanning)

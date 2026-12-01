@@ -1,4 +1,4 @@
-# Lab-2-Bluemoon
+
 # Bluemoon: 2021 — Vulnhub Machine Walkthrough
 
 A full penetration-testing walkthrough of the **Bluemoon: 2021** boot2root machine from Vulnhub, covering reconnaissance, web enumeration, credential extraction, FTP access, SSH brute-forcing, and privilege escalation to root via a Docker misconfiguration.
@@ -391,4 +391,4 @@ instagram = ___kirthik___
 
 ---
 
-*Walkthrough documented for coursework purposes as part of a vulnerability analysis lab exercise on a Vulnhub practice machine.*
+
